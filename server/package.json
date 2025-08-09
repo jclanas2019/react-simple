@@ -1,0 +1,10 @@
+{
+  "name": "react-simple-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "schema": "psql \"$DATABASE_URL\" -f src/sql/schema.sql",
+    "seed": "psql \"$DATABASE_URL\" -f src/sql/seed.sql"
+  }
+}
